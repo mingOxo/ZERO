@@ -6,9 +6,9 @@ ZERO 是一个运行在 Windows 电脑上的桌面 AI 助手：可以语音或�
 
 > ⚠️ **0.1 测试版说明**：这是早期测试版本，功能、界面和配置项都可能在后续版本中调整，可能存在不稳定或未覆盖到的问题，欢迎反馈。
 >
-> **这个发布版本保留语音唤醒、语音对话和语音指令**，使用内置的本地语音识别引擎离线识别；**不包含按 CapsLock 键把说话内容识别成文字输入到其他软件的听写功能**，CapsLock 保持系统原本的大小写切换。中文播报使用 Windows 系统语音。
+> **支持语音唤醒、语音对话和语音指令**，使用内置的本地语音识别引擎离线识别。中文播报使用 Windows 系统语音。
 >
-> **This is ZERO 0.1 Beta.** Voice wake-up, voice chat and spoken commands are included, using the bundled offline speech recognition engine. CapsLock dictation (typing by voice into other applications) is NOT included; CapsLock keeps its normal system behavior. Spoken replies use the built-in Windows SAPI voices in Chinese and English.
+> **This is ZERO 0.1 Beta.** Voice wake-up, voice chat and spoken commands are supported, using the bundled offline speech recognition engine. Spoken replies use the built-in Windows SAPI voices in Chinese and English.
 
 ## 下载 / Download
 
@@ -51,7 +51,6 @@ Download the latest `ZERO-0.1-Beta-win-x64.zip` (about 1.52 GB) from the **[Rele
 - 创建 Word 文档并写入完整文章，支持字数、字号、字符间距（字距加宽）、行距、首行缩进
 - 音量调节、一键静音、语速调节、麦克风与扬声器切换
 - 系统托盘常驻
-- 说明：公开版不包含 CapsLock 听写打字功能
 
 ## 系统要求 / Requirements
 
@@ -94,6 +93,5 @@ Download the latest `ZERO-0.1-Beta-win-x64.zip` (about 1.52 GB) from the **[Rele
 ## 隐私 / Privacy
 
 - 语音唤醒与语音识别在本机由内置的离线引擎完成，录音不会上传到任何语音服务；使用 API 模式时，识别出的文字会发送给你在设置中配置的大模型服务。
-- 公开版不包含 CapsLock 听写打字功能，也不会把你说的话自动输入到其他软件。
 - API Key 只保存在本机 `config.json`，不会发往除你选择的大模型接口以外的任何地方。
 - 本发布包不包含任何个人音色样本或开发者本机的 API Key。
