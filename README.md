@@ -10,6 +10,12 @@ ZERO 是一个运行在 Windows 电脑上的桌面 AI 助手：可以语音或�
 >
 > **This is ZERO 0.1 Beta.** Voice wake-up, voice chat and spoken commands are supported, using the bundled offline speech recognition engine. Spoken replies use the built-in Windows SAPI voices in Chinese and English.
 
+> ⚠️ **免责声明 / Disclaimer**
+>
+> 本软件为免费测试软件，按“现状”提供，不作任何保证。使用本软件即表示你理解并自行承担全部风险：因使用或无法使用本软件造成的任何直接或间接损失，包括但不限于电脑死机或崩溃、系统或软件损坏、文件或数据丢失、账号异常、误操作后果，以及 API 调用产生的 Token、额度或费用消耗等，均由使用者自行承担，作者不承担任何责任。请在使用前备份重要数据，并自行留意 API 平台的用量和费用。
+>
+> This software is provided “as is”, without warranty of any kind. You use it entirely at your own risk. The author is not liable for any direct or indirect loss or damage arising from the use of or inability to use this software, including but not limited to system crashes, OS/software damage, data or file loss, account issues, unintended actions, or API token/credit/usage charges. Please back up important data and monitor your API usage and costs.
+
 ## 下载 / Download
 
 前往 **[Releases](https://github.com/mingOxo/ZERO/releases/tag/v0.1-beta)** 下载 `ZERO-0.1-Beta-win-x64.zip`（约 1.52 GB，请同时解压 `engine` 文件夹）。
