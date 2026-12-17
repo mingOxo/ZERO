@@ -12,9 +12,9 @@ ZERO 是一个运行在 Windows 电脑上的桌面 AI 助手：可以语音或�
 
 ## 下载 / Download
 
-前往 **[Releases](https://github.com/mingOxo/ZERO/releases/latest)** 下载 `ZERO-0.1-Beta-win-x64.zip`（约 1.52 GB，请同时解压 `engine` 文件夹）。
+前往 **[Releases](https://github.com/mingOxo/ZERO/releases/tag/v0.1-beta)** 下载 `ZERO-0.1-Beta-win-x64.zip`（约 1.52 GB，请同时解压 `engine` 文件夹）。
 
-Download the latest `ZERO-0.1-Beta-win-x64.zip` (about 1.52 GB) from the **[Releases](https://github.com/mingOxo/ZERO/releases/latest)** page.
+Download the latest `ZERO-0.1-Beta-win-x64.zip` (about 1.52 GB) from the **[Releases](https://github.com/mingOxo/ZERO/releases/tag/v0.1-beta)** page.
 
 ## 快速开始 / Quick Start
 
